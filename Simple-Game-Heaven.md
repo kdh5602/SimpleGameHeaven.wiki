@@ -7,9 +7,9 @@
  
 ## 1. 기능 
 ### 1.1 사용 모듈
-     - tkinter : <https://wiki.python.org/moin/TkInter>
-     - pygame : <https://www.pygame.org/wiki/about>
-     - numpy : <https://numpy.org/about/>
+- tkinter : <https://wiki.python.org/moin/TkInter>
+- pygame : <https://www.pygame.org/wiki/about>
+- numpy : <https://numpy.org/about/>
 ### 1.2 모듈 설치 방법
      -tkinter : import 명령어로 가져와서 인스턴스만 생성하면 사용 가능
      -pygame : a. 명령 프롬프트(cmd) 실행 
@@ -41,4 +41,3 @@
 ### 2.2  2인용
    - Omok Game : https://github.com/narvik37/omok.git
    - Chess Game : https://github.com/PetruMicu/PythonChess.git 
-
