@@ -7,8 +7,8 @@
  
 ## 1. 기능 
 ### 1.1 사용 모듈
-     - tkinter
-     - pygame
+     - tkinter : https://wiki.python.org/moin/TkInter
+     - pygame 
      - numpy
 ### 1.2 모듈 설치 방법
      -tkinter : import 명령어로 가져와서 인스턴스만 생성하면 사용 가능
